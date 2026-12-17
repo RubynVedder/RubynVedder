@@ -29,6 +29,6 @@ Lokal, ohne Cloud, ohne Konto: Ihre Daten verlassen nie Ihren Rechner.
 
 ---
 
-▶️ 14 Demo-Videos auf YouTube: **[Rubyn AI](https://www.youtube.com/@rubynvedder)** · #LokaleKI
+▶️ 14 Videos auf YouTube: **[Rubyn AI](https://www.youtube.com/@rubynvedder)** · #LokaleKI
 
 <sub>Ideen, Konzeptionen und Umsetzungen in Zusammenarbeit mit Richel Vedder.</sub>
