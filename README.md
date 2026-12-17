@@ -1,7 +1,7 @@
 # Rubyn Vedder · Rubyn AI
 
 **Offline-Werkzeuge für kritische Infrastrukturen und kleine Betriebe.**
-Lokal, ohne Cloud, ohne Konto: Ihre Daten verlassen nie Ihren Rechner.
+Lokal, ohne Cloud, ohne Konto: Ihre Daten bleiben auf Ihrem Rechner, Online-Abfragen nur mit Ihrer Zustimmung.
 
 *Offline tools for critical infrastructure (KRITIS/OT) and small businesses — local, no cloud, no account.*
 
